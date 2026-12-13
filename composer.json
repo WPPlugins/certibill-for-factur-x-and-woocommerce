@@ -1,0 +1,53 @@
+{
+    "name": "deepfix/certibill-for-factur-x-and-woocommerce",
+    "description": "WooCommerce e-invoicing compliance (Factur-X / EN 16931 PDF/A-3 + CII XML), B2B checkout, webhooks and e-reporting.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://deepfix.fr/",
+    "keywords": [
+        "wordpress",
+        "woocommerce",
+        "factur-x",
+        "zugferd",
+        "en16931",
+        "e-invoicing",
+        "facture electronique"
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "ext-mbstring": "*",
+        "ext-zlib": "*",
+        "setasign/fpdi": "^2.6",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "wp-coding-standards/wpcs": "^3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "CertiBill\\": "includes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true,
+        "platform": {
+            "php": "8.1.0"
+        },
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    },
+    "scripts": {
+        "lint": "@php -r \"$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator('includes')); $files = array_merge(['certibill-for-factur-x-and-woocommerce.php', 'uninstall.php'], array_map('strval', iterator_to_array($it))); $fail = 0; foreach ($files as $f) { if (substr($f, -4) !== '.php') { continue; } $out = []; exec(escapeshellarg(PHP_BINARY) . ' -l ' . escapeshellarg($f), $out, $code); if ($code !== 0) { $fail = 1; echo implode(PHP_EOL, $out), PHP_EOL; } } exit($fail);\"",
+        "phpcs": "phpcs",
+        "phpcbf": "phpcbf",
+        "build": [
+            "@composer install --no-dev --optimize-autoloader --classmap-authoritative"
+        ]
+    }
+}

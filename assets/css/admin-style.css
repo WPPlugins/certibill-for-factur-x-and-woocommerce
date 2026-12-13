@@ -1,0 +1,415 @@
+/* ==========================================================================
+   CertiBill — Scoped WordPress & WooCommerce Admin Styles
+   ========================================================================== */
+
+.certibill-admin-wrap {
+	max-width: 1120px;
+	margin: 20px 20px 40px 0;
+}
+
+.certibill-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 20px 24px;
+	margin-bottom: 18px;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.certibill-header__title {
+	margin: 0 0 6px !important;
+	padding: 0 !important;
+	font-size: 22px;
+	font-weight: 600;
+	color: #0f172a;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.certibill-header__subtitle {
+	margin: 0;
+	color: #475569;
+	font-size: 13px;
+}
+
+.certibill-version-pill {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #f1f5f9;
+	color: #334155;
+	border: 1px solid #cbd5e1;
+}
+
+.certibill-status-pill {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 9px;
+	border-radius: 999px;
+	background: #e0f2fe;
+	color: #0369a1;
+}
+
+/* Navigation Tabs */
+.certibill-nav-tabs {
+	margin-bottom: 18px;
+	border-bottom-color: #dcdcde;
+}
+
+.certibill-nav-tabs .nav-tab {
+	border-radius: 6px 6px 0 0;
+	font-weight: 500;
+	padding: 8px 16px;
+}
+
+.certibill-nav-tabs .nav-tab-active {
+	background: #ffffff;
+	border-bottom-color: #ffffff;
+	color: #0f172a;
+}
+
+/* Cards */
+.certibill-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 22px 26px;
+	margin-bottom: 20px;
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.certibill-card h2 {
+	margin-top: 0;
+	margin-bottom: 6px;
+	font-size: 16px;
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.certibill-card h3 {
+	margin-top: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.certibill-inline-grid {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	align-items: flex-start;
+}
+
+.certibill-inline-grid input[type="text"],
+.certibill-inline-grid input[type="email"],
+.certibill-inline-grid input[type="date"] {
+	min-width: 170px;
+}
+
+.certibill-secret-row {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+/* Compliance Badges (Orders Table, Header & Metabox) */
+.certibill-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 9px;
+	border-radius: 999px;
+	font-size: 11.5px;
+	font-weight: 600;
+	line-height: 1.4;
+	white-space: nowrap;
+}
+
+.certibill-badge--compliant {
+	background: #dcfce7;
+	color: #166534;
+	border: 1px solid #86efac;
+}
+
+.certibill-badge--warning {
+	background: #fef3c7;
+	color: #92400e;
+	border: 1px solid #fcd34d;
+}
+
+.certibill-badge--error {
+	background: #fee2e2;
+	color: #991b1b;
+	border: 1px solid #fca5a5;
+}
+
+.certibill-badge--muted {
+	background: #f1f5f9;
+	color: #475569;
+	border: 1px solid #cbd5e1;
+}
+
+/* Accessible Hover/Focus Tooltip on Compliance Badges */
+.certibill-has-tooltip {
+	position: relative;
+	cursor: help;
+}
+
+.certibill-has-tooltip:hover::after,
+.certibill-has-tooltip:focus::after {
+	content: attr(data-tooltip);
+	position: absolute;
+	left: 0;
+	top: calc(100% + 6px);
+	z-index: 9999;
+	min-width: 240px;
+	max-width: 340px;
+	padding: 8px 10px;
+	border-radius: 6px;
+	background: #0f172a;
+	color: #f8fafc;
+	font-size: 11.5px;
+	font-weight: 400;
+	line-height: 1.45;
+	white-space: pre-wrap;
+	box-shadow: 0 8px 20px rgba(15, 23, 42, 0.25);
+	pointer-events: none;
+}
+
+/* WooCommerce Orders Column */
+.certibill-order-cell {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	align-items: flex-start;
+}
+
+.certibill-order-cell__doc {
+	font-size: 12px;
+	color: #334155;
+}
+
+.certibill-dl-link {
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.certibill-dl-link:hover {
+	text-decoration: underline;
+}
+
+/* Order Edit Metabox */
+.certibill-metabox__row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.certibill-metabox__btns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.certibill-metabox__refunds {
+	border-top: 1px solid #e2e8f0;
+	margin-top: 10px;
+	padding-top: 6px;
+}
+
+.certibill-metabox__refund-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 6px;
+	font-size: 12px;
+	margin-bottom: 5px;
+}
+
+.certibill-issue-list {
+	margin: 6px 0 10px;
+	padding: 8px 10px 8px 22px;
+	border-radius: 6px;
+	font-size: 11.5px;
+	line-height: 1.4;
+}
+
+.certibill-issue-list--error {
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+	color: #7f1d1d;
+}
+
+.certibill-issue-list--warning {
+	background: #fffbeb;
+	border: 1px solid #fde68a;
+	color: #78350f;
+}
+
+.certibill-muted {
+	color: #64748b;
+}
+
+/* Batch Processor & Progress Bar */
+.certibill-batch-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 14px;
+	align-items: flex-end;
+	margin: 14px 0 16px;
+}
+
+.certibill-batch-controls label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 12.5px;
+	font-weight: 600;
+	color: #334155;
+}
+
+.certibill-batch-controls label.certibill-batch-checkbox {
+	flex-direction: row;
+	align-items: center;
+	font-weight: 400;
+	padding-bottom: 6px;
+}
+
+.certibill-batch-actions {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.certibill-progress-wrap {
+	margin-top: 16px;
+}
+
+.certibill-progress-bar {
+	width: 100%;
+	height: 14px;
+	background: #e2e8f0;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+.certibill-progress-bar__fill {
+	height: 100%;
+	background: linear-gradient(90deg, #1e3a5f, #0f766e);
+	border-radius: 999px;
+	transition: width 0.25s ease;
+}
+
+.certibill-progress-stats {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	margin-top: 6px;
+	font-size: 12.5px;
+	font-weight: 600;
+	color: #1e293b;
+}
+
+.certibill-batch-log {
+	margin-top: 10px;
+	padding: 10px 12px;
+	max-height: 220px;
+	overflow-y: auto;
+	background: #0f172a;
+	color: #e2e8f0;
+	border-radius: 6px;
+	font-size: 11.5px;
+	line-height: 1.5;
+}
+
+/* Webhook Test Controls */
+.certibill-webhook-actions {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	margin-top: 16px;
+}
+
+.certibill-webhook-result {
+	margin-top: 14px;
+	padding: 12px 14px;
+	border-radius: 6px;
+	font-size: 13px;
+}
+
+.certibill-webhook-result--loading {
+	background: #f1f5f9;
+	border: 1px solid #cbd5e1;
+	color: #334155;
+}
+
+.certibill-webhook-result--success {
+	background: #f0fdf4;
+	border: 1px solid #86efac;
+	color: #166534;
+}
+
+.certibill-webhook-result--error {
+	background: #fef2f2;
+	border: 1px solid #fca5a5;
+	color: #991b1b;
+}
+
+.certibill-code-block {
+	background: #0f172a;
+	color: #f8fafc;
+	padding: 14px 16px;
+	border-radius: 6px;
+	overflow-x: auto;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+/* Support & Hooks Tab */
+.certibill-support-box {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	flex-wrap: wrap;
+	padding: 18px 20px;
+	border-radius: 8px;
+	background: #f0f9ff;
+	border: 1px solid #bae6fd;
+	margin-bottom: 18px;
+}
+
+.certibill-support-box p {
+	margin: 4px 0 0;
+	color: #334155;
+	max-width: 640px;
+}
+
+.certibill-support-box__actions {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.certibill-hooks-ref ul {
+	margin: 8px 0 0;
+	padding-left: 18px;
+}
+
+.certibill-hooks-ref li {
+	margin-bottom: 6px;
+	font-size: 12.5px;
+	color: #334155;
+}
